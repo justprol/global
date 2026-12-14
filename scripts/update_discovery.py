@@ -22,6 +22,7 @@ UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, 
 # 웹 게시 주소. 저장소 변수 DISCOVERY_CSV_URL(설정 > Secrets and variables > Actions > Variables)이 있으면 그것을 먼저 사용
 CANDIDATES = [u for u in [
     os.environ.get('DISCOVERY_CSV_URL', '').strip(),
+    'https://docs.google.com/spreadsheets/d/e/2PACX-1vT2hzFTKSxI9mqL69Ud7-7bnTJm2sqk0sXJ3bdXiWB6DuykfHoBWeu1Ls3VX4G3tUNPl85nNzDmB7-c/pub?gid=1934835272&single=true&output=csv',
     f'https://docs.google.com/spreadsheets/d/{SHEET_ID}/pub?gid={GID}&single=true&output=csv',
     f'https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?format=csv&gid={GID}',
 ] if u]
